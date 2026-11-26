@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>About · Limo &amp; Party Bus Ads</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap">
+<script src="image-slot.js"></script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:#f8f5ef;color:#1c1813;font-family:'Manrope',system-ui,sans-serif;font-size:16px;line-height:1.6;text-wrap:pretty;-webkit-font-smoothing:antialiased}
+a{color:#8f6e30;text-underline-offset:4px}
+a:hover{color:#5e4718}
+::selection{background:#e8d6ab;color:#1a1610}
+</style>
+</helmet>
+<div style="min-height:100vh;display:flex;flex-direction:column">
+<header style="position:sticky;top:0;z-index:40;background:rgba(248,245,239,0.94);backdrop-filter:blur(10px);border-bottom:1px solid rgba(28,24,19,0.08)">
+  <div style="display:flex;align-items:center;flex-wrap:wrap;gap:12px 32px;padding:14px clamp(20px,4vw,48px);max-width:1240px;margin:0 auto">
+    <a href="./" style="display:flex;flex-direction:column;gap:3px;margin-right:auto;text-decoration:none;color:#1c1813">
+      <span style="font-family:'DM Serif Display',serif;font-size:23px;line-height:1">Limo <span style="font-style:italic;color:#8f6e30">&amp;</span> Party Bus Ads</span>
+      <sc-if value="{{ desktop }}" hint-placeholder-val="{{ true }}"><span style="font-size:11px;letter-spacing:0.06em;color:#6b6255">Lead generation for limo and party bus companies, by Manish Kumar</span></sc-if>
+    </a>
+    <sc-if value="{{ desktop }}" hint-placeholder-val="{{ true }}">
+      <nav style="display:flex;align-items:center;gap:28px;font-size:14px;font-weight:600;white-space:nowrap">
+        <a href="./" style="color:#1c1813;text-decoration:none" style-hover="color:#8f6e30">Home</a>
+        <a href="results" style="color:#1c1813;text-decoration:none" style-hover="color:#8f6e30">Results</a>
+        <a href="about" style="color:#8f6e30;text-decoration:none">About</a>
+        <a href="tel:+14846260126" style="color:#1c1813;text-decoration:none" style-hover="color:#8f6e30">(484) 626-0126</a>
+        <a href="book-a-call" style="color:#f3dea6;background:#14110d;text-decoration:none;padding:11px 20px;border-radius:999px;letter-spacing:0.1em;text-transform:uppercase;font-size:12px;font-weight:700" style-hover="background:#2a241b;color:#f3dea6">Book a Call</a>
+      </nav>
+    </sc-if>
+    <sc-if value="{{ phone }}" hint-placeholder-val="{{ false }}">
+      <div style="display:flex;align-items:center;gap:10px">
+        <a href="tel:+14846260126" style="display:flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid #8f6e30;border-radius:999px;color:#8f6e30;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase">Call</a>
+        <button type="button" aria-label="Menu" onClick="{{ toggleMenu }}" style="width:44px;height:44px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;background:transparent;border:1px solid rgba(28,24,19,0.2);border-radius:999px;cursor:pointer;padding:0"><span style="display:block;width:18px;height:1.5px;background:#1c1813"></span><span style="display:block;width:18px;height:1.5px;background:#1c1813"></span></button>
+      </div>
+    </sc-if>
+    <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+      <div style="flex-basis:100%;display:flex;flex-direction:column">
+        <a href="./" style="display:block;padding:14px 0;border-top:1px solid rgba(28,24,19,0.1);font-size:16px;text-decoration:none;color:#1c1813">Home</a>
+        <a href="results" style="display:block;padding:14px 0;border-top:1px solid rgba(28,24,19,0.1);font-size:16px;text-decoration:none;color:#1c1813">Results</a>
+        <a href="about" style="display:block;padding:14px 0;border-top:1px solid rgba(28,24,19,0.1);font-size:16px;text-decoration:none;color:#8f6e30">About</a>
+        <a href="book-a-call" style="display:block;padding:14px 0;border-top:1px solid rgba(28,24,19,0.1);font-size:16px;text-decoration:none;color:#1c1813">Book a Call</a>
+      </div>
+    </sc-if>
+  </div>
+</header>
+<main style="flex:1">
+  <section style="max-width:1240px;margin:0 auto;padding-left:clamp(20px,4vw,48px);padding-right:clamp(20px,4vw,48px);padding-top:clamp(28px,4vw,56px);padding-bottom:clamp(40px,5vw,64px)" data-screen-label="About">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:clamp(28px,5vw,64px);align-items:center">
+      <div style="display:flex;flex-direction:column;gap:20px">
+        <span style="align-self:flex-start;display:flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:#efe5cf;color:#6e5020;font-size:12px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase"><span style="width:7px;height:7px;border-radius:50%;background:#b08a3e"></span>About</span>
+        <h1 style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(40px,5.6vw,80px);line-height:1.02;margin:0">Hi, I'm <span style="font-style:italic;background:linear-gradient(100deg,#6e5020 0%,#b08a3e 45%,#7d5f26 100%);-webkit-background-clip:text;background-clip:text;color:transparent">Manish.</span></h1>
+        <p style="margin:0;font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(21px,2.1vw,26px);line-height:1.42;color:#1c1813">For the last 5–6 years, I've helped ground transportation companies get more bookings, from Google Ads, email, social media and more.</p>
+        <p style="margin:0;font-size:16.5px;line-height:1.7;color:#4a4237;max-width:58ch">I led sales and marketing at Rally / OurBus for 4.5 years and founded a group transportation company in the New York and New Jersey market. I've handled the late-night quote requests, the last-minute prom changes and the vendors who don't call back. So I build marketing that brings in the bookings you actually want.</p>
+        <p style="margin:0;font-size:16.5px;line-height:1.7;color:#4a4237;max-width:58ch">I work with a small number of limo and party bus companies at a time. You deal with me directly, and I'll always tell you straight what's working.</p>
+      </div>
+      <div style="position:relative">
+        <img src="assets/manish.png" alt="Manish Kumar" style="display:block;width:100%;aspect-ratio:4/4.6;object-fit:cover;object-position:50% 25%;border-radius:20px;box-shadow:0 30px 60px rgba(20,17,13,0.18)">
+        <div style="position:absolute;left:clamp(-24px,-2vw,-10px);bottom:28px;background:#14110d;color:#f8f5ef;padding:16px 20px;border-radius:14px;box-shadow:0 18px 40px rgba(20,17,13,0.28);display:flex;flex-direction:column;gap:2px">
+          <span style="font-family:'DM Serif Display',serif;font-weight:400;font-size:30px;line-height:1;color:#f3dea6">4.5 years</span>
+          <span style="font-size:12.5px;color:#d8cfbf">at Rally / OurBus</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width:1240px;margin:0 auto;padding-left:clamp(20px,4vw,48px);padding-right:clamp(20px,4vw,48px)">
+    <div style="background:#14110d;border-radius:24px;padding:clamp(18px,3vw,32px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(calc(50% - 5px),220px),1fr));gap:10px">
+      <div style="background:#221d16;border:1px solid rgba(243,222,166,0.16);border-radius:14px;padding:clamp(14px,2vw,22px);display:flex;flex-direction:column;gap:6px"><span style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(22px,3vw,34px);line-height:1.1;color:#f3dea6">5–6 years</span><span style="font-size:14px;color:#d8cfbf">in lead generation</span></div>
+      <div style="background:#221d16;border:1px solid rgba(243,222,166,0.16);border-radius:14px;padding:clamp(14px,2vw,22px);display:flex;flex-direction:column;gap:6px"><span style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(22px,3vw,34px);line-height:1.1;color:#f3dea6">4.5 years</span><span style="font-size:14px;color:#d8cfbf">at Rally / OurBus</span></div>
+      <div style="background:#221d16;border:1px solid rgba(243,222,166,0.16);border-radius:14px;padding:clamp(14px,2vw,22px);display:flex;flex-direction:column;gap:6px"><span style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(22px,3vw,34px);line-height:1.1;color:#f3dea6">Founder</span><span style="font-size:14px;color:#d8cfbf">of a group transportation company</span></div>
+      <div style="background:#221d16;border:1px solid rgba(243,222,166,0.16);border-radius:14px;padding:clamp(14px,2vw,22px);display:flex;flex-direction:column;gap:6px"><span style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(22px,3vw,34px);line-height:1.1;color:#f3dea6">Works with</span><span style="font-size:14px;color:#d8cfbf">LimoAnywhere and Moovs</span></div>
+    </div>
+  </section>
+
+  <section style="max-width:1240px;margin:0 auto;padding-left:clamp(20px,4vw,48px);padding-right:clamp(20px,4vw,48px);padding-top:clamp(48px,6vw,80px);padding-bottom:clamp(48px,6vw,80px)">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 40px;margin-bottom:clamp(20px,3vw,32px)">
+      <div><p style="font-size:12px;letter-spacing:0.22em;text-transform:uppercase;font-weight:700;color:#8f6e30;margin:0 0 10px">The trips I market</p><h2 style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(28px,3.4vw,44px);line-height:1.1;margin:0">Proms, weddings and <span style="font-style:italic;color:#8f6e30">nights out</span></h2></div>
+      
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:14px">
+      <img src="assets/party-bus-night.png" alt="Party bus at night with prom groups inside" style="display:block;width:100%;aspect-ratio:1672/941;object-fit:cover;border-radius:20px;box-shadow:0 18px 40px rgba(20,17,13,0.16)">
+      <img src="assets/wedding-shuttle.png" alt="Wedding couple beside a black shuttle bus" style="display:block;width:100%;aspect-ratio:1672/941;object-fit:cover;object-position:60% 60%;border-radius:20px;box-shadow:0 18px 40px rgba(20,17,13,0.16)">
+    </div>
+  </section>
+  <section style="max-width:1240px;margin:0 auto;padding-left:clamp(20px,4vw,48px);padding-right:clamp(20px,4vw,48px);padding-top:clamp(48px,6vw,80px);padding-bottom:clamp(48px,6vw,80px)">
+    <div style="border-radius:24px;padding:clamp(32px,5vw,64px) clamp(22px,4vw,48px);background:radial-gradient(700px 300px at 50% 0%,rgba(243,222,166,0.5),transparent 70%),#efe5cf;display:flex;flex-direction:column;align-items:center;text-align:center;gap:22px">
+      <h2 style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(30px,4.4vw,58px);line-height:1.08;margin:0;max-width:18ch">Let's talk about <span style="font-style:italic;color:#7d5f26">your fleet.</span></h2>
+      <a href="book-a-call" style="background:#14110d;color:#f3dea6;padding:17px 30px;border-radius:999px;text-align:center;width:{{ btnWidth }};font-size:13px;font-weight:800;letter-spacing:0.12em;text-transform:uppercase;text-decoration:none" style-hover="background:#2a241b;color:#f3dea6">Book a free 30-minute call</a>
+      <a href="tel:+14846260126" style="font-size:15px;font-weight:600;color:#6e5020">Or call (484) 626-0126</a>
+    </div>
+  </section>
+</main>
+<footer style="border-top:1px solid rgba(28,24,19,0.08)">
+  <div style="max-width:1240px;margin:0 auto;padding:clamp(22px,3vw,32px) clamp(20px,4vw,48px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 32px;font-size:14px;color:#6b6255">
+    <span><span style="font-family:'DM Serif Display',serif;color:#1c1813">Limo <span style="font-style:italic;color:#8f6e30">&amp;</span> Party Bus Ads</span> · © 2026 Manish Kumar</span>
+    <div style="display:flex;flex-wrap:wrap;gap:10px 28px">
+      <a href="mailto:manish@limopartybusads.com">manish@limopartybusads.com</a>
+      <a href="tel:+14846260126" style="white-space:nowrap">(484) 626-0126</a>
+    </div>
+  </div>
+</footer>
+<sc-if value="{{ phone }}" hint-placeholder-val="{{ false }}">
+  <div style="height:80px"></div>
+  <div style="position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;gap:10px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(248,245,239,0.97);border-top:1px solid rgba(200,169,106,0.35)">
+    <a href="tel:+14846260126" style="display:flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border:1px solid #8f6e30;border-radius:999px;color:#8f6e30;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase">Call</a>
+    <a href="book-a-call" style="flex:1;display:flex;align-items:center;justify-content:center;min-height:48px;padding:0 12px;border-radius:999px;background:linear-gradient(100deg,#9c7a3c 0%,#e8cf93 38%,#c29a52 64%,#f3dea6 100%);color:#1a1610;text-decoration:none;font-size:12px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;white-space:nowrap">Book a free 30-minute call</a>
+  </div>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { w: typeof window !== 'undefined' ? window.innerWidth : 1280, menu: false };
+  componentDidMount() { this._r = () => this.setState({ w: window.innerWidth }); window.addEventListener('resize', this._r); this._r(); }
+  componentWillUnmount() { window.removeEventListener('resize', this._r); }
+  renderVals() {
+    const phone = this.state.w < 1000, small = this.state.w < 600;
+    return {
+      phone, desktop: !phone, menuOpen: phone && this.state.menu,
+      toggleMenu: () => this.setState(s => ({ menu: !s.menu })),
+      btnWidth: small ? '100%' : 'auto',
+      calH: phone ? '1060px' : '740px'
+    };
+  }
+}
+</script>
+</body>
+</html>

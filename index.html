@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Limo &amp; Party Bus Ads · Lead generation for limo and party bus companies</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap">
+<script src="image-slot.js"></script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:#f8f5ef;color:#1c1813;font-family:'Manrope',system-ui,sans-serif;font-size:16px;line-height:1.6;text-wrap:pretty;-webkit-font-smoothing:antialiased}
+a{color:#8f6e30;text-underline-offset:4px}
+a:hover{color:#5e4718}
+::selection{background:#e8d6ab;color:#1a1610}
+</style>
+</helmet>
+<div style="min-height:100vh;display:flex;flex-direction:column">
+
+<header style="position:sticky;top:0;z-index:40;background:rgba(248,245,239,0.94);backdrop-filter:blur(10px);border-bottom:1px solid rgba(28,24,19,0.08)">
+  <div style="display:flex;align-items:center;flex-wrap:wrap;gap:12px 32px;padding:14px clamp(20px,4vw,48px);max-width:1240px;margin:0 auto">
+    <a href="./" style="display:flex;flex-direction:column;gap:3px;margin-right:auto;text-decoration:none;color:#1c1813">
+      <span style="font-family:'DM Serif Display',serif;font-size:23px;line-height:1">Limo <span style="font-style:italic;color:#8f6e30">&amp;</span> Party Bus Ads</span>
+      <sc-if value="{{ desktop }}" hint-placeholder-val="{{ true }}"><span style="font-size:11px;letter-spacing:0.06em;color:#6b6255">Lead generation for limo and party bus companies, by Manish Kumar</span></sc-if>
+    </a>
+    <sc-if value="{{ desktop }}" hint-placeholder-val="{{ true }}">
+      <nav style="display:flex;align-items:center;gap:28px;font-size:14px;font-weight:600;white-space:nowrap">
+        <a href="./" style="color:#8f6e30;text-decoration:none">Home</a>
+        <a href="results" style="color:#1c1813;text-decoration:none" style-hover="color:#8f6e30">Results</a>
+        <a href="about" style="color:#1c1813;text-decoration:none" style-hover="color:#8f6e30">About</a>
+        <a href="tel:+14846260126" style="color:#1c1813;text-decoration:none" style-hover="color:#8f6e30">(484) 626-0126</a>
+        <a href="book-a-call" style="color:#f3dea6;background:#14110d;text-decoration:none;padding:11px 20px;border-radius:999px;letter-spacing:0.1em;text-transform:uppercase;font-size:12px;font-weight:700" style-hover="background:#2a241b;color:#f3dea6">Book a Call</a>
+      </nav>
+    </sc-if>
+    <sc-if value="{{ phone }}" hint-placeholder-val="{{ false }}">
+      <div style="display:flex;align-items:center;gap:10px">
+        <a href="tel:+14846260126" style="display:flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid #8f6e30;border-radius:999px;color:#8f6e30;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase">Call</a>
+        <button type="button" aria-label="Menu" onClick="{{ toggleMenu }}" style="width:44px;height:44px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;background:transparent;border:1px solid rgba(28,24,19,0.2);border-radius:999px;cursor:pointer;padding:0"><span style="display:block;width:18px;height:1.5px;background:#1c1813"></span><span style="display:block;width:18px;height:1.5px;background:#1c1813"></span></button>
+      </div>
+    </sc-if>
+    <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+      <div style="flex-basis:100%;display:flex;flex-direction:column">
+        <a href="./" style="display:block;padding:14px 0;border-top:1px solid rgba(28,24,19,0.1);font-size:16px;text-decoration:none;color:#8f6e30">Home</a>
+        <a href="results" style="display:block;padding:14px 0;border-top:1px solid rgba(28,24,19,0.1);font-size:16px;text-decoration:none;color:#1c1813">Results</a>
+        <a href="about" style="display:block;padding:14px 0;border-top:1px solid rgba(28,24,19,0.1);font-size:16px;text-decoration:none;color:#1c1813">About</a>
+        <a href="book-a-call" style="display:block;padding:14px 0;border-top:1px solid rgba(28,24,19,0.1);font-size:16px;text-decoration:none;color:#1c1813">Book a Call</a>
+      </div>
+    </sc-if>
+  </div>
+</header>
+
+<main style="flex:1">
+  <section data-screen-label="Hero" style="max-width:1240px;margin:0 auto;padding:clamp(28px,4vw,56px) clamp(20px,4vw,48px) clamp(40px,5vw,64px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:clamp(28px,4vw,56px);align-items:center">
+    <div style="display:flex;flex-direction:column;gap:22px">
+      <span style="align-self:flex-start;display:flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:#efe5cf;color:#6e5020;font-size:12px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase"><span style="width:7px;height:7px;border-radius:50%;background:#b08a3e"></span>For limo and party bus operators</span>
+      <h1 style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(40px,5.6vw,78px);line-height:1.02;letter-spacing:-0.015em;margin:0">Book more <span style="font-style:italic;background:linear-gradient(100deg,#6e5020 0%,#b08a3e 45%,#7d5f26 100%);-webkit-background-clip:text;background-clip:text;color:transparent">proms, weddings and nights out</span>.</h1>
+      <p style="font-size:clamp(16px,1.4vw,18px);line-height:1.65;max-width:52ch;margin:0;color:#4a4237">I help limo and party bus companies get more booked trips from Google Ads, email, social media and AI search like ChatGPT. I know your busy weekends, your peak seasons and the difference between a real booking and a tire-kicker.</p>
+      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:6px">
+        <a href="book-a-call" style="background:linear-gradient(100deg,#9c7a3c 0%,#e8cf93 38%,#c29a52 64%,#f3dea6 100%);color:#1a1610;padding:17px 30px;border-radius:999px;text-align:center;width:{{ btnWidth }};font-size:13px;font-weight:800;letter-spacing:0.12em;text-transform:uppercase;text-decoration:none;box-shadow:0 10px 24px rgba(143,110,48,0.28)" style-hover="filter:brightness(1.06);color:#1a1610">Book a free 30-minute call</a>
+        <a href="book-a-call#audit" style="font-size:15px;font-weight:600;color:#8f6e30;text-align:center;width:{{ btnWidth }}">Or get a free audit of your marketing</a>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px 20px;font-size:13.5px;font-weight:600;color:#564d41">
+        <span>Month-to-month</span><span style="color:#c9b78f">·</span><span>You own your accounts</span><span style="color:#c9b78f">·</span><span>From $250/month</span>
+      </div>
+    </div>
+    <div style="position:relative">
+      <img src="assets/party-bus-night.png" alt="Black party bus with purple lights at night" style="display:block;width:100%;aspect-ratio:4/4.4;object-fit:cover;object-position:0% 50%;border-radius:18px;box-shadow:0 30px 60px rgba(20,17,13,0.22)">
+      <div style="position:absolute;left:clamp(-28px,-2vw,-12px);bottom:28px;background:#14110d;color:#f8f5ef;padding:16px 20px;border-radius:14px;box-shadow:0 18px 40px rgba(20,17,13,0.28);display:flex;flex-direction:column;gap:2px">
+        <span style="font-family:'DM Serif Display',serif;font-size:34px;line-height:1;color:#f3dea6">27</span>
+        <span style="font-size:12.5px;color:#d8cfbf">quote requests in 3 weeks</span>
+      </div>
+      <div style="position:absolute;right:16px;top:16px;background:#ffffff;padding:12px 16px;border-radius:12px;box-shadow:0 12px 30px rgba(20,17,13,0.16);display:flex;flex-direction:column;gap:2px">
+        <span style="font-family:'DM Serif Display',serif;font-size:26px;line-height:1;color:#7d5f26">$22</span>
+        <span style="font-size:12px;color:#564d41">per lead, new account</span>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#14110d;color:#f8f5ef">
+    <div style="max-width:1240px;margin:0 auto;padding:20px clamp(20px,4vw,48px);display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px">
+      <span style="font-size:12px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:#c8a96a;white-space:nowrap">Channels I run</span>
+      <div style="display:flex;flex-wrap:wrap;gap:8px">
+        <span style="padding:7px 14px;border:1px solid rgba(243,222,166,0.3);border-radius:999px;font-size:13.5px;font-weight:600">Google Ads</span>
+        <span style="padding:7px 14px;border:1px solid rgba(243,222,166,0.3);border-radius:999px;font-size:13.5px;font-weight:600">Meta and Bing</span>
+        <span style="padding:7px 14px;border:1px solid rgba(243,222,166,0.3);border-radius:999px;font-size:13.5px;font-weight:600">Email and SMS</span>
+        <span style="padding:7px 14px;border:1px solid rgba(243,222,166,0.3);border-radius:999px;font-size:13.5px;font-weight:600">Instagram, Facebook, TikTok</span>
+        <span style="padding:7px 14px;border:1px solid rgba(243,222,166,0.3);border-radius:999px;font-size:13.5px;font-weight:600">ChatGPT and Gemini</span>
+        <span style="padding:7px 14px;border:1px solid rgba(243,222,166,0.3);border-radius:999px;font-size:13.5px;font-weight:600">LimoAnywhere and Moovs</span>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width:1240px;margin:0 auto;padding:clamp(48px,6vw,80px) clamp(20px,4vw,48px)">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 32px;margin-bottom:clamp(24px,3vw,36px)">
+      <div>
+        <p style="font-size:12px;letter-spacing:0.22em;text-transform:uppercase;font-weight:700;color:#8f6e30;margin:0 0 10px">The problem</p>
+        <h2 style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(30px,3.6vw,48px);line-height:1.1;margin:0">Sound <span style="font-style:italic;color:#8f6e30">familiar?</span></h2>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px">
+      <div style="background:#ffffff;border:1px solid rgba(200,169,106,0.28);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:14px;box-shadow:0 8px 24px rgba(143,110,48,0.07)">
+        <span style="width:36px;height:36px;border-radius:50%;background:#efe5cf;color:#6e5020;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800">01</span>
+        <p style="margin:0;font-size:16.5px;line-height:1.55">Your phone rings, but half the calls are "how much for 2 hours?" and never book.</p>
+      </div>
+      <div style="background:#ffffff;border:1px solid rgba(200,169,106,0.28);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:14px;box-shadow:0 8px 24px rgba(143,110,48,0.07)">
+        <span style="width:36px;height:36px;border-radius:50%;background:#efe5cf;color:#6e5020;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800">02</span>
+        <p style="margin:0;font-size:16.5px;line-height:1.55">Prom and wedding season sneaks up, and your ads aren't ready for it.</p>
+      </div>
+      <div style="background:#ffffff;border:1px solid rgba(200,169,106,0.28);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:14px;box-shadow:0 8px 24px rgba(143,110,48,0.07)">
+        <span style="width:36px;height:36px;border-radius:50%;background:#efe5cf;color:#6e5020;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800">03</span>
+        <p style="margin:0;font-size:16.5px;line-height:1.55">You're paying for clicks from outside your service area.</p>
+      </div>
+      <div style="background:#ffffff;border:1px solid rgba(200,169,106,0.28);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:14px;box-shadow:0 8px 24px rgba(143,110,48,0.07)">
+        <span style="width:36px;height:36px;border-radius:50%;background:#efe5cf;color:#6e5020;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800">04</span>
+        <p style="margin:0;font-size:16.5px;line-height:1.55">You don't know which marketing brings bookings and which just brings clicks.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#f1ebe0">
+    <div style="max-width:1240px;margin:0 auto;padding:clamp(48px,6vw,80px) clamp(20px,4vw,48px)">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 40px;margin-bottom:clamp(24px,3vw,36px)">
+        <div>
+          <p style="font-size:12px;letter-spacing:0.22em;text-transform:uppercase;font-weight:700;color:#8f6e30;margin:0 0 10px">Services</p>
+          <h2 style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(30px,3.6vw,48px);line-height:1.1;margin:0">What I <span style="font-style:italic;color:#8f6e30">do</span></h2>
+        </div>
+        <p style="margin:0;font-size:16px;line-height:1.6;max-width:46ch;color:#4a4237">Leads come from more than one place. I pick the channels that fit your market and your season, and track every one back to booked rides.</p>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px">
+        <div style="background:#14110d;color:#f8f5ef;border-radius:16px;padding:clamp(22px,2.6vw,30px);display:flex;flex-direction:column;gap:12px">
+          <span style="font-size:12px;font-weight:800;letter-spacing:0.16em;color:#c8a96a">01 · MOST BOOKINGS</span>
+          <h3 style="font-family:'DM Serif Display',serif;font-weight:400;font-size:26px;line-height:1.15;margin:0;color:#f3dea6">Paid ads</h3>
+          <p style="margin:0;font-size:15.5px;line-height:1.6;color:#d8cfbf">Google Ads, plus Meta and Bing when they fit, built around the events that pay: weddings, proms, bachelor and bachelorette parties, birthdays, concerts, wine tours and corporate events.</p>
+        </div>
+        <div style="background:#ffffff;border-radius:16px;padding:clamp(22px,2.6vw,30px);display:flex;flex-direction:column;gap:12px">
+          <span style="font-size:12px;font-weight:800;letter-spacing:0.16em;color:#8f6e30">02</span>
+          <h3 style="font-family:'DM Serif Display',serif;font-weight:400;font-size:26px;line-height:1.15;margin:0">Email and SMS</h3>
+          <p style="margin:0;font-size:15.5px;line-height:1.6;color:#564d41">Quote follow-ups and seasonal campaigns to past customers, so they book again every prom and wedding season.</p>
+        </div>
+        <div style="background:#ffffff;border-radius:16px;padding:clamp(22px,2.6vw,30px);display:flex;flex-direction:column;gap:12px">
+          <span style="font-size:12px;font-weight:800;letter-spacing:0.16em;color:#8f6e30">03</span>
+          <h3 style="font-family:'DM Serif Display',serif;font-weight:400;font-size:26px;line-height:1.15;margin:0">Social media</h3>
+          <p style="margin:0;font-size:15.5px;line-height:1.6;color:#564d41">Posts and ads on Instagram, Facebook and TikTok that show off your fleet to groups planning a night out.</p>
+        </div>
+        <div style="background:#ffffff;border-radius:16px;padding:clamp(22px,2.6vw,30px);display:flex;flex-direction:column;gap:12px">
+          <span style="font-size:12px;font-weight:800;letter-spacing:0.16em;color:#8f6e30">04</span>
+          <h3 style="font-family:'DM Serif Display',serif;font-weight:400;font-size:26px;line-height:1.15;margin:0">AI search and SEO</h3>
+          <p style="margin:0;font-size:15.5px;line-height:1.6;color:#564d41">So your company shows up when people ask ChatGPT, Gemini or Google for a party bus or limo near them.</p>
+        </div>
+        <div style="background:#ffffff;border-radius:16px;padding:clamp(22px,2.6vw,30px);display:flex;flex-direction:column;gap:12px">
+          <span style="font-size:12px;font-weight:800;letter-spacing:0.16em;color:#8f6e30">05</span>
+          <h3 style="font-family:'DM Serif Display',serif;font-weight:400;font-size:26px;line-height:1.15;margin:0">Seasonal planning</h3>
+          <p style="margin:0;font-size:15.5px;line-height:1.6;color:#564d41">Budgets and campaigns that ramp up before prom, wedding and holiday season, not after.</p>
+        </div>
+        <div style="background:#ffffff;border-radius:16px;padding:clamp(22px,2.6vw,30px);display:flex;flex-direction:column;gap:12px">
+          <span style="font-size:12px;font-weight:800;letter-spacing:0.16em;color:#8f6e30">06</span>
+          <h3 style="font-family:'DM Serif Display',serif;font-weight:400;font-size:26px;line-height:1.15;margin:0">Tracking and CRM</h3>
+          <p style="margin:0;font-size:15.5px;line-height:1.6;color:#564d41">Call and form tracking across every channel, plus faster quote follow-up in LimoAnywhere or Moovs, so fewer leads go cold.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width:1240px;margin:0 auto;padding-left:clamp(20px,4vw,48px);padding-right:clamp(20px,4vw,48px);padding-top:clamp(48px,6vw,80px);padding-bottom:clamp(48px,6vw,80px)">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 40px;margin-bottom:clamp(24px,3vw,36px)">
+      <div>
+        <p style="font-size:12px;letter-spacing:0.22em;text-transform:uppercase;font-weight:700;color:#8f6e30;margin:0 0 10px">Events</p>
+        <h2 style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(30px,3.6vw,48px);line-height:1.1;margin:0">Built around the events <span style="font-style:italic;color:#8f6e30">that pay</span></h2>
+      </div>
+      <p style="margin:0;font-size:16px;line-height:1.6;max-width:44ch;color:#4a4237">Every campaign is planned around the trips your customers actually book.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px">
+        <figure style="margin:0;position:relative;border-radius:20px;overflow:hidden;box-shadow:0 18px 40px rgba(20,17,13,0.16)">
+          <img src="assets/prom-interior.png" alt="Prom group dancing inside a party bus" style="display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:32% 50%">
+          <figcaption style="position:absolute;inset:auto 0 0 0;padding:60px 22px 22px;background:linear-gradient(0deg,rgba(20,17,13,0.92) 0%,rgba(20,17,13,0.6) 55%,rgba(20,17,13,0) 100%);display:flex;flex-direction:column;gap:4px">
+            <span style="font-family:'DM Serif Display',serif;font-weight:400;font-size:28px;line-height:1.1;color:#ffffff">Proms</span>
+            <span style="font-size:14px;color:#e8e0d2">Booked months ahead, every spring</span>
+          </figcaption>
+        </figure>
+        <figure style="margin:0;position:relative;border-radius:20px;overflow:hidden;box-shadow:0 18px 40px rgba(20,17,13,0.16)">
+          <img src="assets/wedding-shuttle.png" alt="Wedding couple beside a black shuttle bus" style="display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:88% 50%">
+          <figcaption style="position:absolute;inset:auto 0 0 0;padding:60px 22px 22px;background:linear-gradient(0deg,rgba(20,17,13,0.92) 0%,rgba(20,17,13,0.6) 55%,rgba(20,17,13,0) 100%);display:flex;flex-direction:column;gap:4px">
+            <span style="font-family:'DM Serif Display',serif;font-weight:400;font-size:28px;line-height:1.1;color:#ffffff">Weddings</span>
+            <span style="font-size:14px;color:#e8e0d2">Guest shuttles and the couple's ride</span>
+          </figcaption>
+        </figure>
+        <figure style="margin:0;position:relative;border-radius:20px;overflow:hidden;box-shadow:0 18px 40px rgba(20,17,13,0.16)">
+          <img src="assets/party-bus-sunset.png" alt="Party bus with neon lights at sunset" style="display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:18% 50%">
+          <figcaption style="position:absolute;inset:auto 0 0 0;padding:60px 22px 22px;background:linear-gradient(0deg,rgba(20,17,13,0.92) 0%,rgba(20,17,13,0.6) 55%,rgba(20,17,13,0) 100%);display:flex;flex-direction:column;gap:4px">
+            <span style="font-family:'DM Serif Display',serif;font-weight:400;font-size:28px;line-height:1.1;color:#ffffff">Nights out</span>
+            <span style="font-size:14px;color:#e8e0d2">Birthdays, concerts and weekends</span>
+          </figcaption>
+        </figure>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:16px">
+      <span style="padding:8px 16px;border-radius:999px;background:#ffffff;border:1px solid rgba(200,169,106,0.35);font-size:14px;font-weight:600">Bachelor and bachelorette parties</span>
+      <span style="padding:8px 16px;border-radius:999px;background:#ffffff;border:1px solid rgba(200,169,106,0.35);font-size:14px;font-weight:600">Wine tours</span>
+      <span style="padding:8px 16px;border-radius:999px;background:#ffffff;border:1px solid rgba(200,169,106,0.35);font-size:14px;font-weight:600">Concerts</span>
+      <span style="padding:8px 16px;border-radius:999px;background:#ffffff;border:1px solid rgba(200,169,106,0.35);font-size:14px;font-weight:600">Corporate events</span>
+    </div>
+  </section>
+
+  <section style="max-width:1240px;margin:0 auto;padding:clamp(48px,6vw,80px) clamp(20px,4vw,48px)">
+    <div style="background:#14110d;color:#f8f5ef;border-radius:24px;padding:clamp(24px,4vw,48px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(24px,4vw,48px);align-items:center">
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <p style="font-size:12px;letter-spacing:0.22em;text-transform:uppercase;font-weight:700;color:#c8a96a;margin:0">Results</p>
+        <h2 style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(30px,3.6vw,46px);line-height:1.1;margin:0">Real accounts. <span style="font-style:italic;color:#f3dea6">Real leads.</span></h2>
+        <p style="margin:0;font-size:15.5px;line-height:1.6;color:#d8cfbf;max-width:42ch">A school bus rental account, built from zero in November 2026, with clean tracking from day one.</p>
+        <a href="results" style="align-self:flex-start;margin-top:6px;font-size:14px;font-weight:700;color:#f3dea6">See all results</a>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px">
+        <div style="background:#221d16;border:1px solid rgba(243,222,166,0.16);border-radius:14px;padding:clamp(14px,2vw,22px);display:flex;flex-direction:column;gap:8px"><span style="font-family:'DM Serif Display',serif;font-size:clamp(28px,3.6vw,48px);line-height:1;color:#f3dea6">$42</span><span style="font-size:clamp(12px,1.2vw,13.5px);line-height:1.4;color:#d8cfbf">per lead from Google Ads</span></div>
+        <div style="background:#221d16;border:1px solid rgba(243,222,166,0.16);border-radius:14px;padding:clamp(14px,2vw,22px);display:flex;flex-direction:column;gap:8px"><span style="font-family:'DM Serif Display',serif;font-size:clamp(28px,3.6vw,48px);line-height:1;color:#f3dea6">$22</span><span style="font-size:clamp(12px,1.2vw,13.5px);line-height:1.4;color:#d8cfbf">per lead, counting every website quote request</span></div>
+        <div style="background:#221d16;border:1px solid rgba(243,222,166,0.16);border-radius:14px;padding:clamp(14px,2vw,22px);display:flex;flex-direction:column;gap:8px"><span style="font-family:'DM Serif Display',serif;font-size:clamp(28px,3.6vw,48px);line-height:1;color:#f3dea6">27</span><span style="font-size:clamp(12px,1.2vw,13.5px);line-height:1.4;color:#d8cfbf">quote requests in 3 weeks</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width:1240px;margin:0 auto;padding:0 clamp(20px,4vw,48px) clamp(48px,6vw,80px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:clamp(28px,4vw,56px);align-items:center">
+    <div style="position:relative">
+      <img src="assets/manish.png" alt="Manish Kumar" style="display:block;width:100%;aspect-ratio:5/4;object-fit:cover;object-position:50% 25%;border-radius:20px;box-shadow:0 30px 60px rgba(20,17,13,0.18)">
+    </div>
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <div>
+        <p style="font-size:12px;letter-spacing:0.22em;text-transform:uppercase;font-weight:700;color:#8f6e30;margin:0 0 10px">Why me</p>
+        <h2 style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(28px,3.2vw,42px);line-height:1.12;margin:0">Why limo and party bus companies <span style="font-style:italic;color:#8f6e30">work with me</span></h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px">
+        <div style="background:#ffffff;border:1px solid rgba(200,169,106,0.28);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:6px"><h3 style="font-size:15.5px;font-weight:800;margin:0;color:#7d5f26">Ground transportation only.</h3><p style="margin:0;font-size:14.5px;line-height:1.55;color:#564d41">I don't market dentists or plumbers. Just this industry.</p></div>
+        <div style="background:#ffffff;border:1px solid rgba(200,169,106,0.28);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:6px"><h3 style="font-size:15.5px;font-weight:800;margin:0;color:#7d5f26">Operator experience.</h3><p style="margin:0;font-size:14.5px;line-height:1.55;color:#564d41">4.5 years leading sales and marketing at Rally / OurBus, and founder of a group transportation company in the NY/NJ market.</p></div>
+        <div style="background:#ffffff;border:1px solid rgba(200,169,106,0.28);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:6px"><h3 style="font-size:15.5px;font-weight:800;margin:0;color:#7d5f26">No long contracts.</h3><p style="margin:0;font-size:14.5px;line-height:1.55;color:#564d41">Month-to-month.</p></div>
+        <div style="background:#ffffff;border:1px solid rgba(200,169,106,0.28);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:6px"><h3 style="font-size:15.5px;font-weight:800;margin:0;color:#7d5f26">You own everything.</h3><p style="margin:0;font-size:14.5px;line-height:1.55;color:#564d41">Your ad account, your data, your tracking.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#f1ebe0">
+    <div style="max-width:1240px;margin:0 auto;padding:clamp(48px,6vw,80px) clamp(20px,4vw,48px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(24px,4vw,48px);align-items:center">
+      <div style="display:flex;flex-direction:column;gap:18px">
+        <p style="font-size:12px;letter-spacing:0.22em;text-transform:uppercase;font-weight:700;color:#8f6e30;margin:0">Getting started</p>
+        <h2 style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(30px,3.6vw,48px);line-height:1.1;margin:0">How it <span style="font-style:italic;color:#8f6e30">starts</span></h2>
+        <div style="display:flex;flex-direction:column;gap:10px;margin-top:8px">
+          <div style="display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:start;background:#ffffff;border-radius:14px;padding:18px"><span style="width:44px;height:44px;border-radius:50%;background:#14110d;color:#f3dea6;display:flex;align-items:center;justify-content:center;font-family:'DM Serif Display',serif;font-size:20px">1</span><div><h3 style="font-family:'DM Serif Display',serif;font-weight:400;font-size:21px;margin:0">Free 30-minute call.</h3><p style="margin:4px 0 0;font-size:15px;line-height:1.55;color:#564d41">Tell me about your fleet, your area and your busiest events.</p></div></div>
+          <div style="display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:start;background:#ffffff;border-radius:14px;padding:18px"><span style="width:44px;height:44px;border-radius:50%;background:#14110d;color:#f3dea6;display:flex;align-items:center;justify-content:center;font-family:'DM Serif Display',serif;font-size:20px">2</span><div><h3 style="font-family:'DM Serif Display',serif;font-weight:400;font-size:21px;margin:0">Free marketing audit.</h3><p style="margin:4px 0 0;font-size:15px;line-height:1.55;color:#564d41">I show you where your current ads and marketing are wasting money.</p></div></div>
+          <div style="display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:start;background:#ffffff;border-radius:14px;padding:18px"><span style="width:44px;height:44px;border-radius:50%;background:#14110d;color:#f3dea6;display:flex;align-items:center;justify-content:center;font-family:'DM Serif Display',serif;font-size:20px">3</span><div><h3 style="font-family:'DM Serif Display',serif;font-weight:400;font-size:21px;margin:0">Plan and launch.</h3><p style="margin:4px 0 0;font-size:15px;line-height:1.55;color:#564d41">If it's a fit, your new campaigns go live within about a week.</p></div></div>
+        </div>
+      </div>
+      <div style="position:relative;border-radius:24px;overflow:hidden;box-shadow:0 24px 50px rgba(20,17,13,0.22)">
+        <img src="assets/wedding-collage.png" alt="Black wedding shuttle and party bus interiors" style="display:block;width:100%;aspect-ratio:1672/941;min-height:360px;object-fit:cover">
+        <div style="position:absolute;left:14px;right:14px;bottom:14px;background:rgba(20,17,13,0.9);backdrop-filter:blur(8px);color:#f8f5ef;border-radius:16px;padding:18px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 20px">
+          <div style="display:flex;flex-direction:column;gap:2px"><span style="font-family:'DM Serif Display',serif;font-weight:400;font-size:21px;color:#f3dea6">Free call. Free audit.</span><span style="font-size:13.5px;color:#d8cfbf">Month-to-month. You own your accounts.</span></div>
+          <a href="book-a-call" style="background:linear-gradient(100deg,#9c7a3c 0%,#e8cf93 38%,#c29a52 64%,#f3dea6 100%);color:#1a1610;padding:13px 20px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:0.12em;text-transform:uppercase;text-decoration:none;white-space:nowrap" style-hover="filter:brightness(1.06);color:#1a1610">Book a call</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width:1240px;margin:0 auto;padding:clamp(48px,6vw,80px) clamp(20px,4vw,48px)">
+    <div style="border-radius:24px;padding:clamp(32px,5vw,64px) clamp(22px,4vw,48px);background:radial-gradient(700px 300px at 50% 0%,rgba(243,222,166,0.5),transparent 70%),#efe5cf;display:flex;flex-direction:column;align-items:center;text-align:center;gap:22px">
+      <h2 style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(30px,4.4vw,58px);line-height:1.08;margin:0;max-width:18ch">Want a <span style="font-style:italic;color:#7d5f26">busier weekend</span> calendar?</h2>
+      <a href="book-a-call" style="background:#14110d;color:#f3dea6;padding:17px 30px;border-radius:999px;text-align:center;width:{{ btnWidth }};font-size:13px;font-weight:800;letter-spacing:0.12em;text-transform:uppercase;text-decoration:none" style-hover="background:#2a241b;color:#f3dea6">Book a free 30-minute call</a>
+      <a href="tel:+14846260126" style="font-size:15px;font-weight:600;color:#6e5020">Or call (484) 626-0126</a>
+    </div>
+  </section>
+</main>
+
+<footer style="border-top:1px solid rgba(28,24,19,0.08)">
+  <div style="max-width:1240px;margin:0 auto;padding:clamp(22px,3vw,32px) clamp(20px,4vw,48px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 32px;font-size:14px;color:#6b6255">
+    <span><span style="font-family:'DM Serif Display',serif;color:#1c1813">Limo <span style="font-style:italic;color:#8f6e30">&amp;</span> Party Bus Ads</span> · © 2026 Manish Kumar</span>
+    <div style="display:flex;flex-wrap:wrap;gap:10px 28px">
+      <a href="mailto:manish@limopartybusads.com">manish@limopartybusads.com</a>
+      <a href="tel:+14846260126" style="white-space:nowrap">(484) 626-0126</a>
+    </div>
+  </div>
+</footer>
+<sc-if value="{{ phone }}" hint-placeholder-val="{{ false }}">
+  <div style="height:80px"></div>
+  <div style="position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;gap:10px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(248,245,239,0.97);border-top:1px solid rgba(200,169,106,0.35)">
+    <a href="tel:+14846260126" style="display:flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border:1px solid #8f6e30;border-radius:999px;color:#8f6e30;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase">Call</a>
+    <a href="book-a-call" style="flex:1;display:flex;align-items:center;justify-content:center;min-height:48px;padding:0 12px;border-radius:999px;background:linear-gradient(100deg,#9c7a3c 0%,#e8cf93 38%,#c29a52 64%,#f3dea6 100%);color:#1a1610;text-decoration:none;font-size:12px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;white-space:nowrap">Book a free 30-minute call</a>
+  </div>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { w: typeof window !== 'undefined' ? window.innerWidth : 1280, menu: false };
+  componentDidMount() { this._r = () => this.setState({ w: window.innerWidth }); window.addEventListener('resize', this._r); this._r(); }
+  componentWillUnmount() { window.removeEventListener('resize', this._r); }
+  renderVals() {
+    const phone = this.state.w < 1000, small = this.state.w < 600;
+    return {
+      phone, desktop: !phone, menuOpen: phone && this.state.menu,
+      toggleMenu: () => this.setState(s => ({ menu: !s.menu })),
+      btnWidth: small ? '100%' : 'auto'
+    };
+  }
+}
+</script>
+</body>
+</html>

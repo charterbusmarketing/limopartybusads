@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Results · Limo &amp; Party Bus Ads</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap">
+<script src="image-slot.js"></script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:#f8f5ef;color:#1c1813;font-family:'Manrope',system-ui,sans-serif;font-size:16px;line-height:1.6;text-wrap:pretty;-webkit-font-smoothing:antialiased}
+a{color:#8f6e30;text-underline-offset:4px}
+a:hover{color:#5e4718}
+::selection{background:#e8d6ab;color:#1a1610}
+</style>
+</helmet>
+<div style="min-height:100vh;display:flex;flex-direction:column">
+<header style="position:sticky;top:0;z-index:40;background:rgba(248,245,239,0.94);backdrop-filter:blur(10px);border-bottom:1px solid rgba(28,24,19,0.08)">
+  <div style="display:flex;align-items:center;flex-wrap:wrap;gap:12px 32px;padding:14px clamp(20px,4vw,48px);max-width:1240px;margin:0 auto">
+    <a href="./" style="display:flex;flex-direction:column;gap:3px;margin-right:auto;text-decoration:none;color:#1c1813">
+      <span style="font-family:'DM Serif Display',serif;font-size:23px;line-height:1">Limo <span style="font-style:italic;color:#8f6e30">&amp;</span> Party Bus Ads</span>
+      <sc-if value="{{ desktop }}" hint-placeholder-val="{{ true }}"><span style="font-size:11px;letter-spacing:0.06em;color:#6b6255">Lead generation for limo and party bus companies, by Manish Kumar</span></sc-if>
+    </a>
+    <sc-if value="{{ desktop }}" hint-placeholder-val="{{ true }}">
+      <nav style="display:flex;align-items:center;gap:28px;font-size:14px;font-weight:600;white-space:nowrap">
+        <a href="./" style="color:#1c1813;text-decoration:none" style-hover="color:#8f6e30">Home</a>
+        <a href="results" style="color:#8f6e30;text-decoration:none">Results</a>
+        <a href="about" style="color:#1c1813;text-decoration:none" style-hover="color:#8f6e30">About</a>
+        <a href="tel:+14846260126" style="color:#1c1813;text-decoration:none" style-hover="color:#8f6e30">(484) 626-0126</a>
+        <a href="book-a-call" style="color:#f3dea6;background:#14110d;text-decoration:none;padding:11px 20px;border-radius:999px;letter-spacing:0.1em;text-transform:uppercase;font-size:12px;font-weight:700" style-hover="background:#2a241b;color:#f3dea6">Book a Call</a>
+      </nav>
+    </sc-if>
+    <sc-if value="{{ phone }}" hint-placeholder-val="{{ false }}">
+      <div style="display:flex;align-items:center;gap:10px">
+        <a href="tel:+14846260126" style="display:flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid #8f6e30;border-radius:999px;color:#8f6e30;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase">Call</a>
+        <button type="button" aria-label="Menu" onClick="{{ toggleMenu }}" style="width:44px;height:44px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;background:transparent;border:1px solid rgba(28,24,19,0.2);border-radius:999px;cursor:pointer;padding:0"><span style="display:block;width:18px;height:1.5px;background:#1c1813"></span><span style="display:block;width:18px;height:1.5px;background:#1c1813"></span></button>
+      </div>
+    </sc-if>
+    <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+      <div style="flex-basis:100%;display:flex;flex-direction:column">
+        <a href="./" style="display:block;padding:14px 0;border-top:1px solid rgba(28,24,19,0.1);font-size:16px;text-decoration:none;color:#1c1813">Home</a>
+        <a href="results" style="display:block;padding:14px 0;border-top:1px solid rgba(28,24,19,0.1);font-size:16px;text-decoration:none;color:#8f6e30">Results</a>
+        <a href="about" style="display:block;padding:14px 0;border-top:1px solid rgba(28,24,19,0.1);font-size:16px;text-decoration:none;color:#1c1813">About</a>
+        <a href="book-a-call" style="display:block;padding:14px 0;border-top:1px solid rgba(28,24,19,0.1);font-size:16px;text-decoration:none;color:#1c1813">Book a Call</a>
+      </div>
+    </sc-if>
+  </div>
+</header>
+<main style="flex:1">
+  <section style="max-width:1240px;margin:0 auto;padding-left:clamp(20px,4vw,48px);padding-right:clamp(20px,4vw,48px);padding-top:clamp(28px,4vw,56px)" data-screen-label="Results">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(24px,4vw,48px);align-items:end">
+      <div style="display:flex;flex-direction:column;gap:18px">
+        <span style="align-self:flex-start;display:flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:#efe5cf;color:#6e5020;font-size:12px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase"><span style="width:7px;height:7px;border-radius:50%;background:#b08a3e"></span>Results</span>
+        <h1 style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(38px,5.2vw,72px);line-height:1.04;letter-spacing:-0.01em;margin:0">Work I've done in <span style="font-style:italic;background:linear-gradient(100deg,#6e5020 0%,#b08a3e 45%,#7d5f26 100%);-webkit-background-clip:text;background-clip:text;color:transparent">ground transportation.</span></h1>
+        <p style="font-size:17px;line-height:1.6;margin:0;color:#4a4237">Real companies, real numbers, shared with permission.</p>
+      </div>
+      <div style="background:#14110d;border-radius:22px;padding:clamp(18px,2.6vw,28px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px">
+        <div style="background:#221d16;border:1px solid rgba(243,222,166,0.16);border-radius:14px;padding:clamp(12px,1.8vw,18px);display:flex;flex-direction:column;gap:6px"><span style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(22px,3vw,40px);line-height:1;color:#f3dea6;white-space:nowrap">$22</span><span style="font-size:clamp(12px,1.2vw,13.5px);line-height:1.4;color:#d8cfbf">per lead, counting every website quote request</span></div>
+        <div style="background:#221d16;border:1px solid rgba(243,222,166,0.16);border-radius:14px;padding:clamp(12px,1.8vw,18px);display:flex;flex-direction:column;gap:6px"><span style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(22px,3vw,40px);line-height:1;color:#f3dea6;white-space:nowrap">27</span><span style="font-size:clamp(12px,1.2vw,13.5px);line-height:1.4;color:#d8cfbf">quote requests in 3 weeks</span></div>
+        <div style="background:#221d16;border:1px solid rgba(243,222,166,0.16);border-radius:14px;padding:clamp(12px,1.8vw,18px);display:flex;flex-direction:column;gap:6px"><span style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(22px,3vw,40px);line-height:1;color:#f3dea6;white-space:nowrap">10.3%</span><span style="font-size:clamp(12px,1.2vw,13.5px);line-height:1.4;color:#d8cfbf">click-through rate</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width:1240px;margin:0 auto;padding-left:clamp(20px,4vw,48px);padding-right:clamp(20px,4vw,48px);padding-top:clamp(48px,6vw,80px);padding-bottom:clamp(48px,6vw,80px)">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 40px;margin-bottom:clamp(20px,3vw,32px)">
+      <div><p style="font-size:12px;letter-spacing:0.22em;text-transform:uppercase;font-weight:700;color:#8f6e30;margin:0 0 10px">New accounts</p><h2 style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(28px,3.4vw,44px);line-height:1.1;margin:0">New accounts: <span style="font-style:italic;color:#8f6e30">first weeks</span></h2></div>
+      <p style="margin:0;font-size:15.5px;line-height:1.6;max-width:46ch;color:#4a4237">Built from zero in November 2026, with clean tracking from day one.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px">
+      <article style="background:#ffffff;border:1px solid rgba(200,169,106,0.25);border-radius:22px;padding:clamp(20px,3vw,36px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:clamp(24px,3.5vw,44px);align-items:start;box-shadow:0 10px 30px rgba(143,110,48,0.07)">
+        <div style="display:flex;flex-direction:column;gap:20px">
+          <div style="display:flex;flex-direction:column;gap:12px"><span style="align-self:flex-start;padding:6px 12px;border-radius:999px;background:#efe5cf;color:#6e5020;font-size:11.5px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase">Account D · School bus rentals · 5 metros</span><h3 style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(26px,2.6vw,34px);line-height:1.15;margin:0">27 quote requests in 3 weeks</h3></div>
+          <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px"><div style="background:#f8f5ef;border:1px solid rgba(200,169,106,0.28);border-radius:14px;padding:clamp(12px,1.8vw,18px);display:flex;flex-direction:column;gap:6px"><span style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(22px,3vw,40px);line-height:1;color:#7d5f26;white-space:nowrap">$42</span><span style="font-size:clamp(12px,1.2vw,13.5px);line-height:1.4;color:#564d41">per lead from Google Ads</span></div><div style="background:#f8f5ef;border:1px solid rgba(200,169,106,0.28);border-radius:14px;padding:clamp(12px,1.8vw,18px);display:flex;flex-direction:column;gap:6px"><span style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(22px,3vw,40px);line-height:1;color:#7d5f26;white-space:nowrap">$22</span><span style="font-size:clamp(12px,1.2vw,13.5px);line-height:1.4;color:#564d41">per lead, counting every website quote request</span></div><div style="background:#f8f5ef;border:1px solid rgba(200,169,106,0.28);border-radius:14px;padding:clamp(12px,1.8vw,18px);display:flex;flex-direction:column;gap:6px"><span style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(22px,3vw,40px);line-height:1;color:#7d5f26;white-space:nowrap">27</span><span style="font-size:clamp(12px,1.2vw,13.5px);line-height:1.4;color:#564d41">quote requests in 3 weeks</span></div></div>
+          <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:8px;font-size:15px;line-height:1.6;color:#564d41"><li>5 Search campaigns, one per metro (NYC, Philadelphia, Maryland, NJ, Chicago), at $30/day in total.</li><li>$590 in ad spend brought in 14 quote requests straight from ads. Another 13 came through search and direct visits as the site got noticed.</li><li>Leads include weddings of 44 to 180 guests, school field trips and community events.</li></ul>
+        </div>
+        <figure style="margin:0;display:flex;flex-direction:column;gap:10px">
+          <image-slot id="results-account-d" shape="rounded" radius="14" src="https://charterbusmarketing.com/results/img/account-d-launch.webp" placeholder="ACCOUNT D screenshot" style="display:block;width:100%;aspect-ratio:16/10;border:1px solid rgba(200,169,106,0.3);border-radius:14px"></image-slot>
+          <figcaption style="font-size:13px;color:#6b6255">Google Ads since launch. My lead log matches its 14 ad conversions.</figcaption>
+        </figure>
+      </article>
+      <article style="background:#ffffff;border:1px solid rgba(200,169,106,0.25);border-radius:22px;padding:clamp(20px,3vw,36px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:clamp(24px,3.5vw,44px);align-items:start;box-shadow:0 10px 30px rgba(143,110,48,0.07)">
+        <div style="display:flex;flex-direction:column;gap:20px">
+          <div style="display:flex;flex-direction:column;gap:12px"><span style="align-self:flex-start;padding:6px 12px;border-radius:999px;background:#efe5cf;color:#6e5020;font-size:11.5px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase">Account C · Charter bus brand · Multi-city</span><h3 style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(26px,2.6vw,34px);line-height:1.15;margin:0">Built city by city</h3></div>
+          <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px"><div style="background:#f8f5ef;border:1px solid rgba(200,169,106,0.28);border-radius:14px;padding:clamp(12px,1.8vw,18px);display:flex;flex-direction:column;gap:6px"><span style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(22px,3vw,40px);line-height:1;color:#7d5f26;white-space:nowrap">$39</span><span style="font-size:clamp(12px,1.2vw,13.5px);line-height:1.4;color:#564d41">per lead from Google Ads</span></div><div style="background:#f8f5ef;border:1px solid rgba(200,169,106,0.28);border-radius:14px;padding:clamp(12px,1.8vw,18px);display:flex;flex-direction:column;gap:6px"><span style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(22px,3vw,40px);line-height:1;color:#7d5f26;white-space:nowrap">$32</span><span style="font-size:clamp(12px,1.2vw,13.5px);line-height:1.4;color:#564d41">per lead, counting every website quote request</span></div><div style="background:#f8f5ef;border:1px solid rgba(200,169,106,0.28);border-radius:14px;padding:clamp(12px,1.8vw,18px);display:flex;flex-direction:column;gap:6px"><span style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(22px,3vw,40px);line-height:1;color:#7d5f26;white-space:nowrap">10.3%</span><span style="font-size:clamp(12px,1.2vw,13.5px);line-height:1.4;color:#564d41">click-through rate</span></div></div>
+          <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:8px;font-size:15px;line-height:1.6;color:#564d41"><li>10 Search campaigns, one per metro. NYC and NJ are live first, with 8 more cities built and ready to switch on.</li><li>$355 in ad spend brought in 9 quote requests from ads, plus 2 more from search and direct visits.</li><li>Only real quote requests count as leads. Qualified calls are tracked separately, and phone-number clicks never count.</li></ul>
+        </div>
+        <figure style="margin:0;display:flex;flex-direction:column;gap:10px">
+          <image-slot id="results-account-c" shape="rounded" radius="14" src="https://charterbusmarketing.com/results/img/account-c-launch.webp" placeholder="ACCOUNT C screenshot" style="display:block;width:100%;aspect-ratio:16/10;border:1px solid rgba(200,169,106,0.3);border-radius:14px"></image-slot>
+          <figcaption style="font-size:13px;color:#6b6255">Google Ads since launch. It counts 8 conversions; my lead log shows 9 leads from ads.</figcaption>
+        </figure>
+      </article>
+    </div>
+  </section>
+
+  <section style="background:#f1ebe0">
+    <div style="max-width:1240px;margin:0 auto;padding-left:clamp(20px,4vw,48px);padding-right:clamp(20px,4vw,48px);padding-top:clamp(48px,6vw,80px);padding-bottom:clamp(48px,6vw,80px)">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 40px;margin-bottom:clamp(20px,3vw,32px)">
+      <div><p style="font-size:12px;letter-spacing:0.22em;text-transform:uppercase;font-weight:700;color:#8f6e30;margin:0 0 10px">Takeovers</p><h2 style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(28px,3.4vw,44px);line-height:1.1;margin:0">Takeovers: <span style="font-style:italic;color:#8f6e30">what I found</span></h2></div>
+      <p style="margin:0;font-size:15.5px;line-height:1.6;max-width:46ch;color:#4a4237">Audits of existing accounts at handover. Before-and-after results will follow.</p>
+    </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:16px">
+        <article style="background:#14110d;color:#f8f5ef;border-radius:22px;padding:clamp(20px,3vw,36px);display:flex;flex-direction:column;gap:22px">
+        <div style="display:flex;flex-direction:column;gap:12px"><span style="align-self:flex-start;padding:6px 12px;border-radius:999px;background:rgba(243,222,166,0.14);color:#f3dea6;font-size:11.5px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase">Account A · Charter bus operator · Mid-Atlantic</span><h3 style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(24px,2.4vw,30px);line-height:1.2;margin:0;color:#ffffff">$2,254 spent. Zero leads recorded.</h3></div>
+        <image-slot id="results-account-a" shape="rounded" radius="12" src="https://charterbusmarketing.com/results/img/account-a-old-campaign.webp" placeholder="Screenshot" style="display:block;width:100%;aspect-ratio:16/9;border-radius:12px"></image-slot>
+        <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px"><div style="background:#221d16;border:1px solid rgba(243,222,166,0.16);border-radius:14px;padding:clamp(12px,1.8vw,18px);display:flex;flex-direction:column;gap:6px"><span style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(22px,3vw,40px);line-height:1;color:#f3dea6;white-space:nowrap">$2,254</span><span style="font-size:clamp(12px,1.2vw,13.5px);line-height:1.4;color:#d8cfbf">on one Performance Max campaign</span></div><div style="background:#221d16;border:1px solid rgba(243,222,166,0.16);border-radius:14px;padding:clamp(12px,1.8vw,18px);display:flex;flex-direction:column;gap:6px"><span style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(22px,3vw,40px);line-height:1;color:#f3dea6;white-space:nowrap">9,806</span><span style="font-size:clamp(12px,1.2vw,13.5px);line-height:1.4;color:#d8cfbf">clicks, at about $0.23 each</span></div><div style="background:#221d16;border:1px solid rgba(243,222,166,0.16);border-radius:14px;padding:clamp(12px,1.8vw,18px);display:flex;flex-direction:column;gap:6px"><span style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(22px,3vw,40px);line-height:1;color:#f3dea6;white-space:nowrap">0</span><span style="font-size:clamp(12px,1.2vw,13.5px);line-height:1.4;color:#d8cfbf">conversions recorded</span></div></div>
+        <div style="display:flex;flex-direction:column;gap:10px"><p style="margin:0;font-size:12px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:#c8a96a">What I changed</p><ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:8px;font-size:15px;line-height:1.6;color:#e0d7c7"><li>Paused the old campaign and built 5 Search campaigns by trip type: charter rental, corporate and events, sports and group trips, weddings, and brand.</li><li>Rebuilt tracking so only real leads count: quote requests, calls of 90 seconds or more, and qualified calls from ads.</li><li>Small, controlled budgets per trip type while the new campaigns learn.</li></ul></div>
+        <p style="margin:auto 0 0;padding:14px 16px;border-radius:12px;background:rgba(243,222,166,0.1);font-size:15.5px;color:#f8f5ef"><span style="color:#f3dea6;font-weight:700">So far:</span> 3 real quote requests from the first $324 of spend.</p>
+      </article>
+        <article style="background:#14110d;color:#f8f5ef;border-radius:22px;padding:clamp(20px,3vw,36px);display:flex;flex-direction:column;gap:22px">
+        <div style="display:flex;flex-direction:column;gap:12px"><span style="align-self:flex-start;padding:6px 12px;border-radius:999px;background:rgba(243,222,166,0.14);color:#f3dea6;font-size:11.5px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase">Account B · Charter &amp; shuttle operator · California</span><h3 style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(24px,2.4vw,30px);line-height:1.2;margin:0;color:#ffffff">Thousands of "conversions." Most weren't leads.</h3></div>
+        <image-slot id="results-account-b" shape="rounded" radius="12" src="https://charterbusmarketing.com/results/img/account-b-clicks-counted.webp" placeholder="Screenshot" style="display:block;width:100%;aspect-ratio:16/9;border-radius:12px"></image-slot>
+        <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px"><div style="background:#221d16;border:1px solid rgba(243,222,166,0.16);border-radius:14px;padding:clamp(12px,1.8vw,18px);display:flex;flex-direction:column;gap:6px"><span style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(22px,3vw,40px);line-height:1;color:#f3dea6">6 figures</span><span style="font-size:clamp(12px,1.2vw,13.5px);line-height:1.4;color:#d8cfbf">of ad spend over 2 years</span></div><div style="background:#221d16;border:1px solid rgba(243,222,166,0.16);border-radius:14px;padding:clamp(12px,1.8vw,18px);display:flex;flex-direction:column;gap:6px"><span style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(22px,3vw,40px);line-height:1;color:#f3dea6;white-space:nowrap">~30%</span><span style="font-size:clamp(12px,1.2vw,13.5px);line-height:1.4;color:#d8cfbf">reported conversion rate</span></div><div style="background:#221d16;border:1px solid rgba(243,222,166,0.16);border-radius:14px;padding:clamp(12px,1.8vw,18px);display:flex;flex-direction:column;gap:6px"><span style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(22px,3vw,40px);line-height:1;color:#f3dea6;white-space:nowrap">~72%</span><span style="font-size:clamp(12px,1.2vw,13.5px);line-height:1.4;color:#d8cfbf">of conversions were clicks, not leads</span></div></div>
+        <div style="display:flex;flex-direction:column;gap:10px"><p style="margin:0;font-size:12px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:#c8a96a">What I'm fixing</p><ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:8px;font-size:15px;line-height:1.6;color:#e0d7c7"><li>Count only real leads (submitted quotes and qualified calls), so reports and bidding go after actual bookings.</li><li>Clean up the conversion list and retire dead and test actions.</li><li>Split the catch-all budget by trip type and service area.</li><li>Swap one-off event campaigns for evergreen ones by trip type, with seasonal ad groups inside.</li></ul></div>
+        
+      </article>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width:1240px;margin:0 auto;padding-left:clamp(20px,4vw,48px);padding-right:clamp(20px,4vw,48px);padding-top:clamp(48px,6vw,80px);padding-bottom:clamp(48px,6vw,80px)">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 40px;margin-bottom:clamp(20px,3vw,32px)">
+      <div><p style="font-size:12px;letter-spacing:0.22em;text-transform:uppercase;font-weight:700;color:#8f6e30;margin:0 0 10px">Method</p><h2 style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(28px,3.4vw,44px);line-height:1.1;margin:0">How I <span style="font-style:italic;color:#8f6e30">count</span></h2></div>
+      
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px">
+      <div style="background:#ffffff;border:1px solid rgba(200,169,106,0.28);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px;box-shadow:0 8px 24px rgba(143,110,48,0.07)"><span style="width:36px;height:36px;border-radius:50%;background:#efe5cf;color:#6e5020;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800">01</span><h3 style="font-family:'DM Serif Display',serif;font-weight:400;font-size:22px;margin:0;color:#7d5f26">Real leads only</h3><p style="margin:0;font-size:15px;line-height:1.6;color:#564d41">Submitted quote requests and qualified calls. Button clicks, page views and phone-number taps never count as leads.</p></div>
+      <div style="background:#ffffff;border:1px solid rgba(200,169,106,0.28);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px;box-shadow:0 8px 24px rgba(143,110,48,0.07)"><span style="width:36px;height:36px;border-radius:50%;background:#efe5cf;color:#6e5020;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800">02</span><h3 style="font-family:'DM Serif Display',serif;font-weight:400;font-size:22px;margin:0;color:#7d5f26">Checked twice</h3><p style="margin:0;font-size:15px;line-height:1.6;color:#564d41">On the accounts I built, every lead is logged with its source, campaign and keyword, then matched against what Google Ads reports.</p></div>
+      <div style="background:#ffffff;border:1px solid rgba(200,169,106,0.28);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px;box-shadow:0 8px 24px rgba(143,110,48,0.07)"><span style="width:36px;height:36px;border-radius:50%;background:#efe5cf;color:#6e5020;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800">03</span><h3 style="font-family:'DM Serif Display',serif;font-weight:400;font-size:22px;margin:0;color:#7d5f26">Two numbers, clearly labeled</h3><p style="margin:0;font-size:15px;line-height:1.6;color:#564d41">"Per lead from Google Ads" counts only leads that came straight from an ad. "Every website quote request" counts all leads against the same ad spend.</p></div>
+    </div>
+  </section>
+
+  <section style="background:#f1ebe0">
+    <div style="max-width:1240px;margin:0 auto;padding-left:clamp(20px,4vw,48px);padding-right:clamp(20px,4vw,48px);padding-top:clamp(48px,6vw,80px);padding-bottom:clamp(48px,6vw,80px)">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 40px;margin-bottom:clamp(20px,3vw,32px)">
+      <div><p style="font-size:12px;letter-spacing:0.22em;text-transform:uppercase;font-weight:700;color:#8f6e30;margin:0 0 10px">Websites</p><h2 style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(28px,3.4vw,44px);line-height:1.1;margin:0"><span style="font-style:italic;color:#8f6e30">Websites</span></h2></div>
+      <p style="margin:0;font-size:15.5px;line-height:1.6;max-width:46ch;color:#4a4237">Quote-first sites for bus and limo operators, desktop and phone.</p>
+    </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:16px">
+        <figure style="margin:0;background:#ffffff;border:1px solid rgba(200,169,106,0.25);border-radius:20px;padding:12px;display:flex;flex-direction:column;gap:14px">
+        <image-slot id="work-chartr-bus" shape="rounded" radius="12" src="assets/site-charter.png" placeholder="Website screenshot" style="display:block;width:100%;aspect-ratio:16/10;border-radius:12px"></image-slot>
+        <figcaption style="display:flex;flex-direction:column;gap:6px;padding:0 8px 8px"><span style="align-self:flex-start;padding:6px 12px;border-radius:999px;background:#efe5cf;color:#6e5020;font-size:11.5px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase">Full website · 12 pages</span><span style="font-family:'DM Serif Display',serif;font-weight:400;font-size:24px;color:#1c1813">Nationwide charter bus brand</span><span style="font-size:15px;line-height:1.6;color:#564d41">Dark design with an instant quote form in the hero and pages for each trip type.</span></figcaption>
+      </figure>
+        <figure style="margin:0;background:#ffffff;border:1px solid rgba(200,169,106,0.25);border-radius:20px;padding:12px;display:flex;flex-direction:column;gap:14px">
+        <image-slot id="work-yellow-bus" shape="rounded" radius="12" src="assets/site-schoolbus.png" placeholder="Website screenshot" style="display:block;width:100%;aspect-ratio:16/10;border-radius:12px"></image-slot>
+        <figcaption style="display:flex;flex-direction:column;gap:6px;padding:0 8px 8px"><span style="align-self:flex-start;padding:6px 12px;border-radius:999px;background:#efe5cf;color:#6e5020;font-size:11.5px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase">Full website · 6 pages</span><span style="font-family:'DM Serif Display',serif;font-weight:400;font-size:24px;color:#1c1813">School bus rental company</span><span style="font-size:15px;line-height:1.6;color:#564d41">School bus rentals in NY, NJ, MD, Boston and Chicago: field trips, weddings, film shoots and corporate outings.</span></figcaption>
+      </figure>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px;margin-top:16px">
+        <figure style="margin:0;background:#ffffff;border:1px solid rgba(200,169,106,0.25);border-radius:20px;padding:12px;display:flex;flex-direction:column;gap:14px">
+        <image-slot id="work-bay-area" shape="rounded" radius="12" src="https://charterbusmarketing.com/work/img/qat-homepage.webp" placeholder="Website screenshot" style="display:block;width:100%;aspect-ratio:4/3;border-radius:12px"></image-slot>
+        <figcaption style="display:flex;flex-direction:column;gap:6px;padding:0 8px 8px"><span style="align-self:flex-start;padding:6px 12px;border-radius:999px;background:#efe5cf;color:#6e5020;font-size:11.5px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase">Homepage · SF Bay Area</span><span style="font-family:'DM Serif Display',serif;font-weight:400;font-size:20px;color:#1c1813">Charter &amp; shuttle company</span></figcaption>
+      </figure>
+        <figure style="margin:0;background:#ffffff;border:1px solid rgba(200,169,106,0.25);border-radius:20px;padding:12px;display:flex;flex-direction:column;gap:14px">
+        <image-slot id="work-coach-limo" shape="rounded" radius="12" src="https://charterbusmarketing.com/work/img/custom-coach-homepage.webp" placeholder="Website screenshot" style="display:block;width:100%;aspect-ratio:4/3;border-radius:12px"></image-slot>
+        <figcaption style="display:flex;flex-direction:column;gap:6px;padding:0 8px 8px"><span style="align-self:flex-start;padding:6px 12px;border-radius:999px;background:#efe5cf;color:#6e5020;font-size:11.5px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase">Homepage · NY, NJ, CT, PA</span><span style="font-family:'DM Serif Display',serif;font-weight:400;font-size:20px;color:#1c1813">Coach &amp; limo operator</span></figcaption>
+      </figure>
+        <figure style="margin:0;background:#ffffff;border:1px solid rgba(200,169,106,0.25);border-radius:20px;padding:12px;display:flex;flex-direction:column;gap:14px">
+        <image-slot id="work-upstate" shape="rounded" radius="12" src="https://charterbusmarketing.com/work/img/fitzgerald-homepage.webp" placeholder="Website screenshot" style="display:block;width:100%;aspect-ratio:4/3;border-radius:12px"></image-slot>
+        <figcaption style="display:flex;flex-direction:column;gap:6px;padding:0 8px 8px"><span style="align-self:flex-start;padding:6px 12px;border-radius:999px;background:#efe5cf;color:#6e5020;font-size:11.5px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase">Homepage · Upstate NY</span><span style="font-family:'DM Serif Display',serif;font-weight:400;font-size:20px;color:#1c1813">Charter bus company</span></figcaption>
+      </figure>
+      </div>
+      <p style="margin:24px 0 0;display:flex;justify-content:center"><span style="padding:10px 18px;border-radius:999px;background:#14110d;color:#f3dea6;font-size:clamp(11px,3.3vw,14px);font-weight:700;letter-spacing:0.06em;white-space:nowrap">10-page site · from $400 · ready in 2–3 days</span></p>
+    </div>
+  </section>
+  <section style="max-width:1240px;margin:0 auto;padding-left:clamp(20px,4vw,48px);padding-right:clamp(20px,4vw,48px);padding-top:clamp(48px,6vw,80px);padding-bottom:clamp(48px,6vw,80px)">
+    <div style="border-radius:24px;padding:clamp(32px,5vw,64px) clamp(22px,4vw,48px);background:radial-gradient(700px 300px at 50% 0%,rgba(243,222,166,0.5),transparent 70%),#efe5cf;display:flex;flex-direction:column;align-items:center;text-align:center;gap:22px">
+      <h2 style="font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(30px,4.4vw,58px);line-height:1.08;margin:0;max-width:18ch">Want results <span style="font-style:italic;color:#7d5f26">like these?</span></h2>
+      <a href="book-a-call" style="background:#14110d;color:#f3dea6;padding:17px 30px;border-radius:999px;text-align:center;width:{{ btnWidth }};font-size:13px;font-weight:800;letter-spacing:0.12em;text-transform:uppercase;text-decoration:none" style-hover="background:#2a241b;color:#f3dea6">Book a free 30-minute call</a>
+      <a href="tel:+14846260126" style="font-size:15px;font-weight:600;color:#6e5020">Or call (484) 626-0126</a>
+    </div>
+  </section>
+</main>
+<footer style="border-top:1px solid rgba(28,24,19,0.08)">
+  <div style="max-width:1240px;margin:0 auto;padding:clamp(22px,3vw,32px) clamp(20px,4vw,48px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 32px;font-size:14px;color:#6b6255">
+    <span><span style="font-family:'DM Serif Display',serif;color:#1c1813">Limo <span style="font-style:italic;color:#8f6e30">&amp;</span> Party Bus Ads</span> · © 2026 Manish Kumar</span>
+    <div style="display:flex;flex-wrap:wrap;gap:10px 28px">
+      <a href="mailto:manish@limopartybusads.com">manish@limopartybusads.com</a>
+      <a href="tel:+14846260126" style="white-space:nowrap">(484) 626-0126</a>
+    </div>
+  </div>
+</footer>
+<sc-if value="{{ phone }}" hint-placeholder-val="{{ false }}">
+  <div style="height:80px"></div>
+  <div style="position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;gap:10px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(248,245,239,0.97);border-top:1px solid rgba(200,169,106,0.35)">
+    <a href="tel:+14846260126" style="display:flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border:1px solid #8f6e30;border-radius:999px;color:#8f6e30;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase">Call</a>
+    <a href="book-a-call" style="flex:1;display:flex;align-items:center;justify-content:center;min-height:48px;padding:0 12px;border-radius:999px;background:linear-gradient(100deg,#9c7a3c 0%,#e8cf93 38%,#c29a52 64%,#f3dea6 100%);color:#1a1610;text-decoration:none;font-size:12px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;white-space:nowrap">Book a free 30-minute call</a>
+  </div>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { w: typeof window !== 'undefined' ? window.innerWidth : 1280, menu: false };
+  componentDidMount() { this._r = () => this.setState({ w: window.innerWidth }); window.addEventListener('resize', this._r); this._r(); }
+  componentWillUnmount() { window.removeEventListener('resize', this._r); }
+  renderVals() {
+    const phone = this.state.w < 1000, small = this.state.w < 600;
+    return {
+      phone, desktop: !phone, menuOpen: phone && this.state.menu,
+      toggleMenu: () => this.setState(s => ({ menu: !s.menu })),
+      btnWidth: small ? '100%' : 'auto',
+      calH: phone ? '1060px' : '740px'
+    };
+  }
+}
+</script>
+</body>
+</html>
